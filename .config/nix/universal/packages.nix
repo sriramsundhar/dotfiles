@@ -81,4 +81,6 @@
   pkgs.imagemagick
   pkgs.protobuf
   pkgs.lens
+  pkgs.grpcurl
+  pkgs.herdr
 ]

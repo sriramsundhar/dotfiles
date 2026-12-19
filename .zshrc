@@ -75,6 +75,7 @@ alias ls='colorls'
 alias ll='colorls -al'
 alias c='clear'
 alias fz='nvim $(fzf -m --preview="bat --color=always {}")'
+alias k='kubectl'
 
 # Shell integrations
 eval "$(fzf --zsh)"
@@ -83,6 +84,7 @@ eval "$(zoxide init zsh)"
 export PATH="/run/current-system/sw/bin:$PATH:$HOME/bin:$HOME/.tmux/plugins/tmuxifier/bin"
 #eval "$(tmuxifier init -)"
 eval "$(mise activate zsh)"
+eval "$(akka completion)"
 #litellm dummy
 export LITELLM_MASTER_KEY=sk-1234
 export LITELLM_SALT_KEY=sk1234
