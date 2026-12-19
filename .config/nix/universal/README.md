@@ -29,6 +29,14 @@
   sudo nix profile install .# --extra-experimental-features "nix-command flakes"
   ```
 
+## Update packages (Linux/WSL)
+
+After adding a new package to `packages.nix`, the profile won't pick it up automatically. Upgrade the existing profile entry instead of reinstalling:
+
+```sh
+nix profile upgrade .config/nix/universal --extra-experimental-features "nix-command flakes"
+```
+
 ## Update packages
 
 - To update packages
